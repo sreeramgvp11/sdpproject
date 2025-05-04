@@ -1,0 +1,16 @@
+use this code in the loops
+#pragma omp parallel for collapse(2)
+use this header:
+#include <omp.h>
+double end = omp_get_wtime();
+
+
+compilation:
+g++ -fopenmp matrix_mul.cpp -o matrix_mul
+
+run :
+
+OMP_NUM_THREADS=2 ./matrix_mul
+OMP_NUM_THREADS=4 ./matrix_mul
+
+

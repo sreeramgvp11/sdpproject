@@ -1,0 +1,157 @@
+
+1️⃣️Matrix multiplication
+Sequential 
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+
+Openmp
+
+1 Thread:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+2 Threads:
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+4 Threads:
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+MPI:
+
+2 Processors:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+4 Processors:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+Merge sort
+Sequential 
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+
+Openmp
+
+1 Thread:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+2 Threads:
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+4 Threads:
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+MPI:
+
+2 Processors:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+4 Processors:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+N body simulation
+Sequential 
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+
+Openmp
+
+1 Thread:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+2 Threads:
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+4 Threads:
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+MPI:
+
+2 Processors:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+
+4 Processors:
+
+Execution time:
+Speedup:
+Efficiency:
+Scalability:
+CPU utilization:
+ 

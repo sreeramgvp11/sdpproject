@@ -1,0 +1,14 @@
+sudo apt update
+sudo apt install openmpi-bin openmpi-common libopenmpi-dev -y
+
+Header
+
+#include <mpi.h>
+Compilation
+
+mpic++ -o hello_mpi hello_mpi.cpp
+
+Execution
+
+mpirun -np 4 ./hello_mpi
+
